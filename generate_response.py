@@ -14,8 +14,6 @@ from llama_index.embeddings.openai import OpenAIEmbedding
 from llama_index.llms.mistralai import MistralAI
 from llama_index.llms.openai import OpenAI
 
-from vectorize import save_user_response_to_index
-
 llm: BaseLLM
 embed_model: BaseEmbedding
 ir_chat_engine: BaseChatEngine

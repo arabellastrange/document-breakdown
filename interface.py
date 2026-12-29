@@ -30,12 +30,9 @@ def run():
         </div>
     ''')
 
-
-    searchbot = gr.ChatInterface(fn=search_chat, type="messages", title="DocBot", description=search_description,
+    with gr.Blocks(theme=gr.themes.Soft()) as demo:
+        demo = gr.ChatInterface(fn=search_chat, title="DocBot", description=search_description,
                                  examples=search_examples,
-                                 show_progress="full", theme="soft")
+                                 show_progress="full")
 
-    demo = gr.TabbedInterface([searchbot], ["DocBot"],
-                              theme="soft")
-
-    demo.launch(allowed_paths=["."])
+        demo.launch()
