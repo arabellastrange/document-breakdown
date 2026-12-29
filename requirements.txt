@@ -1,0 +1,10 @@
+gradio
+llama-index
+llama-index-core
+llama-index-llms-mistralai
+llama-index-embeddings-mistralai
+llama-index-embeddings-openai
+llama-index-llms-openai
+# needed for simpledirectoryreader to work
+llama-index-readers-file
+mistralai
